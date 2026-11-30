@@ -37,7 +37,7 @@ The goal is to understand how the web works and develop practical skills in buil
 - [x] CSS Syntax and Selectors
 - [x] Colors and Typography
 - [x] Backgrounds and Borders
-- [ ] Box Model
+- [x] Box Model
 - [ ] Margin and Padding
 - [ ] Display Property
 - [ ] Positioning
