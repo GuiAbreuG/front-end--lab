@@ -40,8 +40,8 @@ The goal is to understand how the web works and develop practical skills in buil
 - [x] Box Model
 - [x] Margin and Padding
 - [x] Display Property
-- [ ] Positioning
-- [ ] Flexbox
+- [x] Positioning
+- [x] Flexbox
 - [ ] CSS Grid
 - [ ] Pseudo-classes
 - [ ] Pseudo-elements
