@@ -38,8 +38,8 @@ The goal is to understand how the web works and develop practical skills in buil
 - [x] Colors and Typography
 - [x] Backgrounds and Borders
 - [x] Box Model
-- [ ] Margin and Padding
-- [ ] Display Property
+- [x] Margin and Padding
+- [x] Display Property
 - [ ] Positioning
 - [ ] Flexbox
 - [ ] CSS Grid
