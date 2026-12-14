@@ -42,7 +42,7 @@ The goal is to understand how the web works and develop practical skills in buil
 - [x] Display Property
 - [x] Positioning
 - [x] Flexbox
-- [ ] CSS Grid
+- [x] CSS Grid
 - [ ] Pseudo-classes
 - [ ] Pseudo-elements
 - [ ] Transitions
